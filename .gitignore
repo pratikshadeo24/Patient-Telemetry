@@ -1,0 +1,62 @@
+# --- Secrets & credentials ---
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Docker ---
+docker-compose.override.yml
+*.env.docker
+
+# --- Spark ---
+spark-warehouse/
+checkpoint/
+checkpoints/
+*.crc
+_SUCCESS
+metastore_db/
+derby.log
+
+# --- dbt ---
+target/
+logs/
+dbt_packages/
+dbt_modules/
+.user.yml
+
+# --- Snowflake ---
+.snowsql/
+*snowsql_config*
+
+# --- GCP ---
+*.json.gcloud
+.gcloud/
+gcloud-service-key.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
